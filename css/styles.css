@@ -1280,10 +1280,6 @@ img, svg {
   font-size: 1rem;
 }
 
-.dock {
-  display: none;
-}
-
 @media (max-width: 980px) {
   .hero,
   .split,
@@ -1405,45 +1401,6 @@ img, svg {
   }
 }
 
-@media (max-width: 860px) {
-  .dock {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 30;
-    background: #ffffff;
-    border-top: 1px solid var(--line);
-    padding: 0.3rem 0.35rem calc(0.3rem + env(safe-area-inset-bottom));
-  }
-
-  .dock a {
-    text-align: center;
-    text-decoration: none;
-    font-weight: 700;
-    border-radius: 12px;
-    padding: 0.62rem 0.2rem;
-  }
-
-  .dock a[data-phone] {
-    color: var(--copper);
-  }
-
-  .dock a[data-wa] {
-    color: var(--wa);
-  }
-
-  .dock a[data-map] {
-    color: var(--teal);
-  }
-
-  body {
-    padding-bottom: calc(4.2rem + env(safe-area-inset-bottom));
-  }
-}
-
 @media (max-width: 720px) {
   .cat-grid,
   .why-grid,
@@ -1484,7 +1441,6 @@ img, svg {
   .header-cta,
   .nav-toggle,
   .nav-scrim,
-  .dock,
   .cta-band,
   .visit-actions,
   .cat-actions {
